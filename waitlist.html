@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waitlist · Sacred Elements Marketplace</title>
+  <meta name="description" content="Notify-me waitlist placeholder for Sacred Elements catalog listings.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-mark" src="assets/favicon.svg" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Sacred Elements</span>
+          <span class="brand-sub">Marketplace · Loyal Jonez</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="guide.html">Free guide</a></li>
+          <li><a href="waitlist.html" aria-current="page">Waitlist</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero wrap">
+      <p class="eyebrow">Waitlist placeholder</p>
+      <h1>Notify me when a listing opens</h1>
+      <p class="lede">Every catalog item is coming soon. This page is the waitlist placeholder. No email is collected until a form service is chosen and added to the slot below.</p>
+    </section>
+    <section class="section wrap">
+      <aside class="signup-slot" aria-labelledby="waitlist-heading">
+        <p class="slot-label">Email signup slot · form service to be added</p>
+        <h2 id="waitlist-heading">Join the Sacred Elements waitlist</h2>
+        <!-- SIGNUP_FORM_SLOT: Replace the placeholder below with the chosen email signup form. Leave the CAN-SPAM note in place and update it if the form service needs different consent wording. -->
+        <div class="signup-placeholder" data-signup-slot="sacred-elements-waitlist">
+          <p>The waitlist form will appear in this slot. Until then, Notify me links land here and no address is stored.</p>
+          <p class="meta" id="waitlist-product">If you arrived from a product page, that listing is still coming soon.</p>
+        </div>
+        <div class="canspam-note">
+          <h3>CAN-SPAM note</h3>
+          <p>If you later join the waitlist, you agree to receive commercial email from The Love Royalty Brand Enterprize about Sacred Elements listings and related offerings you asked to hear about. Consent is voluntary. Every commercial message will identify the sender, include a physical mailing address, and offer a working unsubscribe. Unsubscribe requests will be honored promptly. Mailing address: <span class="placeholder">[BUSINESS MAILING ADDRESS]</span>. Questions: <span class="placeholder">[BUSINESS CONTACT EMAIL]</span>.</p>
+        </div>
+      </aside>
+    </section>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var params = new URLSearchParams(window.location.search);
+        var slug = params.get("product");
+        var config = window.SACRED_ELEMENTS_STORE;
+        var target = document.getElementById("waitlist-product");
+        if (!slug || !config || !config.products || !config.products[slug] || !target) {
+          return;
+        }
+        target.textContent = "You asked to be notified about " + config.products[slug].name + ". That listing is coming soon.";
+      });
+    </script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p>Sacred Elements Marketplace is a brand of The Love Royalty Brand Enterprize, the portfolio of Loyal Jonez. Legal and business name: Alicia L. Wade, sole proprietor, Washington State.</p>
+        <p>Contact email: <span class="placeholder">[BUSINESS CONTACT EMAIL]</span><br>
+        Mailing address: <span class="placeholder">[BUSINESS MAILING ADDRESS]</span></p>
+        <p>Products are for adults 18+ and support enrichment practice only. See the <a href="legal/disclaimer.html">Disclaimer</a>.</p>
+        <p class="copyright">© 2026 Alicia L. Wade / The Love Royalty Brand Enterprize. Sacred Elements.</p>
+      </div>
+      <nav aria-label="Site">
+        <ul class="footer-links">
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="guide.html">Free guide</a></li>
+          <li><a href="legal/privacy.html">Privacy Policy</a></li>
+          <li><a href="legal/terms.html">Terms of Use and Sale</a></li>
+          <li><a href="legal/disclaimer.html">Disclaimer</a></li>
+          <li><a href="legal/cookies.html">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-banner-title" aria-describedby="cookie-banner-desc" hidden>
+    <div class="wrap cookie-inner">
+      <div>
+        <h2 id="cookie-banner-title">Cookies and local storage</h2>
+        <p id="cookie-banner-desc">This site currently sets no non-essential cookies and loads no analytics or third-party embeds. We store your Accept or Decline choice in this browser’s local storage. If optional tools are added later, they will load only after you choose Accept. <a href="legal/cookies.html">Read the cookie notice</a>.</p>
+      </div>
+      <div class="cookie-actions">
+        <button class="button" id="cookie-accept" type="button">Accept</button>
+        <button class="button button-secondary" id="cookie-decline" type="button">Decline</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/store-config.js"></script>
+  <script src="js/consent.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
